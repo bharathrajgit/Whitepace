@@ -1,0 +1,126 @@
+body{
+    margin: 0px;
+}
+
+.whitepace-container{
+    padding-top: 10px;
+    box-sizing: border-box;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color:  #fff;
+    background-size: cover;
+}
+
+.logo-icon-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner-whitepace-container{
+    width: 80%;
+    max-width: 1200px;
+}
+
+.logo-icon{
+    width: 30px;
+    height: 24px;
+    margin-right: 8px;
+    border: 2px solid black;
+    border-radius: 50%;
+    padding-top: 6px;
+    padding-bottom: 4px;
+    padding-left: 3px;
+    padding-right: 3px;
+}
+
+.nav-heading{
+    font-family: "Roboto";
+    font-size: 24px;
+    font-weight: 600;
+    color: #000;
+    flex-grow: 1;
+}
+
+.nav-container{
+    width: 100%;
+    flex-grow: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-item-container{
+    display: flex;
+    flex-grow: 0;
+}
+
+.nav-items-container{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 20px;
+    list-style-type: none;
+}
+
+.nav-item{
+    margin-right: 24px;
+    color: #000;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Roboto";
+}
+
+.login-button{
+    margin-left: 14px;
+    margin-right: 28px;
+    margin-top: 8px;
+    width: 90px;
+    height: 40px;
+    border-radius: 8px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #FDF8E4;
+    cursor: pointer;
+}
+
+.whitepace-button{
+    cursor: pointer;
+    margin-top: 8px;
+    width: 160px;
+    height: 40px;
+    color: #000;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 12px;
+    border-radius: 8px;
+    font-weight: 500;
+    background-color: #54a1ff;
+}
+
+.main-container{
+    height: 80vh;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.whitepace-heading{
+    color: #000;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 900;
+    font-size: 44px;
+}
+
+.whitepace-description{
+    color: #000;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.collaboration-logo{
+    width: 40vw;
+    height: 490px;
+}
